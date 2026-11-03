@@ -196,14 +196,14 @@ export default function Navbar() {
           {/* Right: contact info */}
           <div className="hidden md:flex items-center gap-5 ml-auto">
             <a
-              href="tel:+18009874569"
+              href="tel:+919892356024"
               className="flex items-center gap-1.5 text-[11px] font-medium transition-colors duration-200"
               style={{ color: "rgba(200,210,230,0.65)" }}
               onMouseEnter={e => (e.currentTarget.style.color = "#e05a2e")}
               onMouseLeave={e => (e.currentTarget.style.color = "rgba(200,210,230,0.65)")}
             >
               <Phone size={11} className="shrink-0" />
-              +1 (800) 987 456 98
+              +91 98923 56024
             </a>
             <span style={{ width: "1px", height: "14px", background: "rgba(255,255,255,0.12)", display: "inline-block" }} />
             <a

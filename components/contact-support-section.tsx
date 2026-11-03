@@ -26,7 +26,7 @@ export function ContactSupportSection() {
           <div className="mt-8 grid gap-3">
             {supportPoints.map((point) => <div key={point} className="flex items-center gap-3 rounded-xl border border-white/70 bg-white/50 px-4 py-3 text-sm font-semibold text-[#143126] shadow-[0_8px_20px_rgba(33,39,45,0.04)] backdrop-blur-md"><CheckCircle2 size={17} className="shrink-0 text-[#f26522]" />{point}</div>)}
           </div>
-          <a href="tel:+919869809811" className="mt-8 inline-flex items-center gap-3 text-sm font-bold text-[#143126] transition-colors hover:text-[#f26522]"><span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#0b1f37] text-white"><Phone size={16} /></span>Prefer to talk? Call +91 9869809811</a>
+          <a href="tel:+919892356024" className="mt-8 inline-flex items-center gap-3 text-sm font-bold text-[#143126] transition-colors hover:text-[#f26522]"><span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#0b1f37] text-white"><Phone size={16} /></span>Prefer to talk? Call +91 98923 56024</a>
         </div>
 
         <div className="relative overflow-hidden rounded-[1.6rem] border border-white/90 bg-white/58 p-6 shadow-[0_24px_60px_rgba(20,49,38,0.12)] backdrop-blur-2xl sm:p-8">

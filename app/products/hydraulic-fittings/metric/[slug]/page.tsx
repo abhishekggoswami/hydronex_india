@@ -111,9 +111,9 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             <div className="bg-gray-50 p-6 rounded-lg">
               <p className="text-sm font-semibold text-gray-900 mb-4">Questions? Contact our team</p>
               <div className="flex flex-col gap-2">
-                <a href="tel:+91" className="flex items-center gap-2 text-gray-600 hover:text-[#e05a2e] transition-colors">
+                <a href="tel:+919892356024" className="flex items-center gap-2 text-gray-600 hover:text-[#e05a2e] transition-colors">
                   <Phone size={16} />
-                  <span>+91 XXXX-XXXX-XXXX</span>
+                  <span>+91 98923 56024</span>
                 </a>
                 <a href="mailto:info@hydronex.com" className="flex items-center gap-2 text-gray-600 hover:text-[#e05a2e] transition-colors">
                   <Mail size={16} />

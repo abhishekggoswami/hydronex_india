@@ -405,9 +405,9 @@ export default function Home() {
         <div className="relative z-10 mx-auto max-w-[1280px]">
           <ScrollReveal className="mx-auto max-w-2xl text-center"><p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#d7521c]">05 / get expert support</p><h2 className="mt-5 text-[clamp(2.8rem,5vw,5.2rem)] font-semibold leading-[0.93] tracking-[-0.07em]">Bring clarity to your next hydraulic project.</h2><p className="mt-5 text-base leading-7 text-black/60">Tell us about your requirement and our team will help you choose the right fitting, hose or coupling.</p></ScrollReveal>
 
-          <div className="mt-14 grid gap-5 lg:grid-cols-[0.92fr_1.08fr]">
-            <ScrollReveal className="rounded-[1.5rem] border border-white/70 bg-white/80 p-6 shadow-[0_18px_44px_rgba(33,39,45,0.08)] backdrop-blur-xl sm:p-8">
-              <div className="flex items-start justify-between gap-5"><div><p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#d7521c]">Support request</p><h3 className="mt-3 text-3xl font-semibold tracking-[-0.05em]">How can we help?</h3></div><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#0b1f37] text-white"><Phone size={16} /></span></div>
+          <div className="mt-16 grid items-start gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
+            <ScrollReveal className="min-w-0">
+              <div><p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#d7521c]">Support request / 01</p><h3 className="mt-3 text-3xl font-semibold tracking-[-0.05em] sm:text-4xl">Tell us what you need.</h3></div>
               <form className="mt-8 grid gap-4" onSubmit={(event) => { event.preventDefault(); setSupportSent(true) }}>
                 <div className="grid gap-4 sm:grid-cols-2"><label className="grid gap-2 text-sm font-semibold">Name<input required name="name" autoComplete="name" className="h-12 rounded-lg border border-[#0b1f37]/15 bg-white/75 px-4 text-sm font-normal outline-none transition focus:border-[#f26522] focus:ring-4 focus:ring-[#f26522]/10" placeholder="Your name" /></label><label className="grid gap-2 text-sm font-semibold">Phone<input required name="phone" type="tel" autoComplete="tel" className="h-12 rounded-lg border border-[#0b1f37]/15 bg-white/75 px-4 text-sm font-normal outline-none transition focus:border-[#f26522] focus:ring-4 focus:ring-[#f26522]/10" placeholder="Your phone number" /></label></div>
                 <label className="grid gap-2 text-sm font-semibold">Email<input required name="email" type="email" autoComplete="email" className="h-12 rounded-lg border border-[#0b1f37]/15 bg-white/75 px-4 text-sm font-normal outline-none transition focus:border-[#f26522] focus:ring-4 focus:ring-[#f26522]/10" placeholder="you@company.com" /></label>
@@ -418,9 +418,33 @@ export default function Home() {
               </form>
             </ScrollReveal>
 
-            <ScrollReveal delay={0.12} className="overflow-hidden rounded-[1.5rem] border border-white/70 bg-white/80 shadow-[0_18px_44px_rgba(33,39,45,0.08)] backdrop-blur-xl">
-              <div className="grid gap-4 p-6 sm:grid-cols-2 sm:p-8"><a href="tel:+919869809811" className="group rounded-xl bg-[#0b1f37] p-5 text-white transition-transform hover:-translate-y-1"><Phone size={19} className="text-[#ff9b6d]" /><p className="mt-5 text-[10px] font-bold uppercase tracking-[0.16em] text-[#ff9b6d]">Phone</p><p className="mt-2 text-lg font-semibold">+91 9869809811</p><p className="mt-2 text-sm leading-5 text-white/65">Direct contact with our sales team</p></a><div className="rounded-xl border border-[#0b1f37]/10 bg-[#f8faf8] p-5"><MapPin size={19} className="text-[#f26522]" /><p className="mt-5 text-[10px] font-bold uppercase tracking-[0.16em] text-[#d7521c]">Location</p><p className="mt-2 text-lg font-semibold leading-snug">Uran Karanja Road</p><p className="mt-2 text-sm leading-5 text-black/60">Tal Uran, Dist Raigad 400702</p></div></div>
-              <div className="mx-6 mb-6 overflow-hidden rounded-xl border border-[#0b1f37]/10 sm:mx-8 sm:mb-8"><iframe title="Hydronex office location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3775.731401145381!2d72.9470456!3d18.8546071!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7d978bb9deae3%3A0xb50d93d069df69e0!2sOm%20Sai%20Engineering%20Works!5e0!3m2!1sen!2sin!4v1787789310196!5m2!1sen!2sin" className="h-[340px] w-full border-0" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen /></div>
+            <ScrollReveal delay={0.12} className="min-w-0 lg:border-l lg:border-[#143126]/15 lg:pl-12 xl:pl-20">
+              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#d7521c]">Direct contact / 02</p>
+              <h3 className="mt-4 max-w-[12ch] text-[clamp(2.25rem,4vw,4.2rem)] font-semibold leading-[1.02] tracking-[-0.065em] text-[#143126]">Let's get your project moving.</h3>
+              <p className="mt-5 max-w-md text-base leading-7 text-[#143126]/65">Have a product question or need a quotation? Speak directly with the Hydronex team.</p>
+              <div className="mt-11 border-t border-[#143126]/15 pt-7">
+                <div className="flex items-start gap-4">
+                  <Phone size={21} className="mt-1 shrink-0 text-[#f26522]" />
+                  <div className="min-w-0">
+                    <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#d7521c]">Call our team</p>
+                    <a href="tel:+919892356024" className="mt-2 inline-block text-[clamp(1.65rem,2.9vw,2.8rem)] font-semibold leading-tight tracking-[-0.055em] text-[#143126] transition-colors hover:text-[#f26522]">+91 98923 56024</a>
+                    <p className="mt-2 text-sm text-[#143126]/60">Direct sales and product enquiries</p>
+                  </div>
+                </div>
+              </div>
+              <div className="mt-8 border-t border-[#143126]/15 pt-7">
+                <div className="flex items-start gap-4">
+                  <MapPin size={21} className="mt-1 shrink-0 text-[#f26522]" />
+                  <div>
+                    <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#d7521c]">Find us</p>
+                    <p className="mt-2 text-2xl font-semibold tracking-[-0.04em] text-[#143126]">Uran Karanja Road</p>
+                    <p className="mt-2 text-sm leading-6 text-[#143126]/60">Tal Uran, Dist Raigad, Maharashtra 400702</p>
+                  </div>
+                </div>
+              </div>
+              <div className="mt-9 border-t border-[#143126]/15 pt-7">
+                <Link href="/contact" className="group inline-flex items-center gap-3 text-sm font-bold text-[#143126] transition-colors hover:text-[#f26522]">Explore more contact options <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" /></Link>
+              </div>
             </ScrollReveal>
           </div>
         </div>
@@ -458,7 +482,7 @@ export default function Home() {
           <div>
             <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#f26522]">Get in touch</p>
             <div className="mt-5 flex flex-col gap-4 text-sm text-white/70">
-              <a href="tel:+180098745698" className="flex items-center gap-2 hover:text-white"><Phone size={15} /> +1 (800) 987 456 98</a>
+              <a href="tel:+919892356024" className="flex items-center gap-2 hover:text-white"><Phone size={15} /> +91 98923 56024</a>
               <a href="mailto:info@hydronex.com" className="flex items-center gap-2 hover:text-white"><Mail size={15} /> info@hydronex.com</a>
             </div>
           </div>

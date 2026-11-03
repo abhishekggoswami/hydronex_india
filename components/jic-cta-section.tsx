@@ -29,7 +29,7 @@ export function JICCtaSection() {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-12">
           {/* Phone */}
           <Link
-            href="tel:+1-555-0123"
+            href="tel:+919892356024"
             className="group bg-white/5 hover:bg-white/10 border border-white/10 hover:border-[#e05a2e]/50
               rounded-sm p-6 transition-all duration-300 text-center"
           >
@@ -37,7 +37,7 @@ export function JICCtaSection() {
               <Phone size={24} className="text-[#e05a2e]" />
             </div>
             <h3 className="font-bold text-white mb-1">Call Us</h3>
-            <p className="text-sm text-[#8ab5d9]">+1 (555) 012-3456</p>
+            <p className="text-sm text-[#8ab5d9]">+91 98923 56024</p>
           </Link>
 
           {/* Email */}

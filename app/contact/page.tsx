@@ -26,7 +26,7 @@ export default function ContactPage() {
 
             <div className="relative mt-8 flex min-h-[430px] flex-1 sm:mt-10">
               <div className="relative h-full min-h-[430px] flex-1 overflow-hidden rounded-[1.75rem] bg-[#dbeaf3] sm:min-h-[540px] sm:rounded-[2.25rem] lg:min-h-[max(620px,calc(100svh-300px))]">
-                <iframe title="Hydronex office location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3775.731401145381!2d72.9470456!3d18.8546071!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7d978bb9deae3%3A0xb50d93d069df69e0!2sOm%20Sai%20Engineering%20Works!5e0!3m2!1sen!2sin!4v1787789310196!5m2!1sen!2sin" className="absolute inset-0 h-full w-full border-0" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+                <video autoPlay muted loop playsInline preload="metadata" className="pointer-events-none absolute inset-0 h-full w-full object-cover" aria-label="Hydronex at work"><source src="/videos/hydronex-about.mp4" type="video/mp4" /></video>
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0b2722]/30 via-transparent to-[#0b2722]/5" />
 
                 <div className="absolute inset-x-0 bottom-0 z-10 h-[258px] sm:h-[184px] lg:h-[170px]">
@@ -37,7 +37,7 @@ export default function ContactPage() {
                   <p className="absolute left-8 top-3 z-10 text-[10px] font-bold uppercase tracking-[0.13em] text-[#5f756c] sm:left-10 sm:top-3">Hydronex contact</p>
                   <div className="relative z-10 grid h-full grid-cols-1 gap-4 px-6 pb-6 pt-[66px] sm:grid-cols-3 sm:items-end sm:gap-x-3 sm:gap-y-4 sm:px-10 sm:pb-5 sm:pt-[63px] lg:grid-cols-[1.45fr_repeat(3,minmax(0,1fr))] lg:items-center lg:gap-0 lg:px-12 lg:pb-4 lg:pt-[52px]">
                     <p className="max-w-[350px] text-xl font-semibold leading-[1.04] tracking-[-0.04em] text-[#17372c] sm:col-span-3 sm:text-2xl lg:col-span-1">Talk to the team behind every dependable connection.</p>
-                    <a href="tel:+919869809811" className="border-l border-[#17372c]/10 px-2 text-center transition-colors hover:text-[#f26522] sm:px-5"><p className="font-heading text-xl font-extrabold tracking-[-0.05em] text-[#17372c] sm:text-2xl">+91 9869809811</p><p className="mt-1 text-[9px] font-semibold leading-tight text-[#61786e] sm:text-[11px]">direct sales support</p></a>
+                    <a href="tel:+919892356024" className="border-l border-[#17372c]/10 px-2 text-center transition-colors hover:text-[#f26522] sm:px-5"><p className="font-heading text-xl font-extrabold tracking-[-0.05em] text-[#17372c] sm:text-2xl">+91 98923 56024</p><p className="mt-1 text-[9px] font-semibold leading-tight text-[#61786e] sm:text-[11px]">direct sales support</p></a>
                     <div className="border-l border-[#17372c]/10 px-2 text-center sm:px-5"><p className="font-heading text-xl font-extrabold tracking-[-0.05em] text-[#17372c] sm:text-2xl">Uran</p><p className="mt-1 text-[9px] font-semibold leading-tight text-[#61786e] sm:text-[11px]">Karanja Road, Tal Uran</p></div>
                     <div className="border-l border-[#17372c]/10 px-2 text-center sm:px-5"><p className="font-heading text-xl font-extrabold tracking-[-0.05em] text-[#17372c] sm:text-2xl">400702</p><p className="mt-1 text-[9px] font-semibold leading-tight text-[#61786e] sm:text-[11px]">Dist Raigad, Maharashtra</p></div>
                   </div>

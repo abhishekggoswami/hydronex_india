@@ -357,7 +357,7 @@ export function ReusableHoseProductDetail({
 
                 {/* Ringing phone call now button */}
                 <a
-                  href="tel:+1234567890"
+                  href="tel:+919892356024"
                   className="bsp-call-btn inline-flex items-center justify-center gap-2.5 font-bold px-7 py-3
                     transition-all duration-200 active:scale-[0.98]"
                   style={{

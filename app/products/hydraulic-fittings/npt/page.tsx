@@ -110,14 +110,14 @@ export default function NPTFittingsPage() {
         supplementaryContent={
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-3">
             <Link
-              href="tel:+1-555-0123"
+              href="tel:+919892356024"
               className="group rounded-sm border border-white/20 bg-white/10 p-5 text-center transition-all duration-300 hover:border-white/45 hover:bg-white/18 hover:-translate-y-1"
             >
               <span className="mb-3 inline-flex rounded-full bg-white/15 p-3 text-white transition-transform duration-300 group-hover:scale-110">
                 <Phone size={21} />
               </span>
               <span className="mb-1 block font-bold text-white">Call Us</span>
-              <span className="block text-sm text-white/75">+1 (555) 012-3456</span>
+              <span className="block text-sm text-white/75">+91 98923 56024</span>
             </Link>
             <Link
               href="mailto:sales@hydronex.com"

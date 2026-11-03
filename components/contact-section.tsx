@@ -46,13 +46,13 @@ export default function ContactSection() {
               <div>
                 <h4 className="text-white font-semibold mb-2">Phone</h4>
                 <div className="flex flex-col gap-1">
-                  <a href="tel:+18009874569" className="flex items-center gap-2 text-[#e05a2e] text-sm hover:text-white transition-colors">
+                  <a href="tel:+919892356024" className="flex items-center gap-2 text-[#e05a2e] text-sm hover:text-white transition-colors">
                     <Phone size={13} />
-                    +1 (800) 987 456 98
+                    +91 98923 56024
                   </a>
-                  <a href="tel:+19876543210" className="flex items-center gap-2 text-[#e05a2e] text-sm hover:text-white transition-colors">
+                  <a href="tel:+919892356024" className="flex items-center gap-2 text-[#e05a2e] text-sm hover:text-white transition-colors">
                     <Phone size={13} />
-                    +1 (987) 654 3210
+                    +91 98923 56024
                   </a>
                 </div>
               </div>
