@@ -28,7 +28,7 @@ const categories = [
   { name: "Hydraulic Fittings", href: "/products/hydraulic-fittings", image: "/images/hydraulic-fittings/bsp-male-60-cone-seat-seal-12611.png", label: "Precision fittings", color: "#293e57", diagram: true },
   { name: "Hydraulic Adapters", href: "/products/hydraulic-adapters", image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1E%20-%20Metric%20Male%20O-Ring%20-%20Metric%20Thread%20O-Ring%20Face%20Seal%20Fittings-XsRR4tj0CwwQBfmtfTgbifSHejA5WO.png", label: "System adapters", color: "#4e3a2f" },
   { name: "Hydraulic Quick Couplings", href: "/products/hydraulic-quick-couplings", image: "/images/hydraulic-quick-couplings/kzeb-steel-ball-coupler.png", label: "Fast connection", color: "#263f43" },
-]
+].filter((item) => !["/products/hydraulic-pumps", "/products/hydraulic-motors", "/products/hydraulic-cylinders", "/products/mobile-control-valve"].includes(item.href))
 
 function ProductCategoryCard({ category, index }: { category: (typeof categories)[number]; index: number }) {
   return (

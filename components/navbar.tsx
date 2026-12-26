@@ -97,7 +97,7 @@ const productTree: NavItem[] = [
       { name: "Dust Plug", href: "/products/hydraulic-quick-couplings/dust-plug" },
     ],
   },
-]
+].filter((item) => !["/products/hydraulic-pumps", "/products/hydraulic-motors", "/products/hydraulic-cylinders", "/products/mobile-control-valve"].includes(item.href))
 
 const navLinks = [
   { name: "About",    href: "/#about" },

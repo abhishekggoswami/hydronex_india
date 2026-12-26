@@ -5,6 +5,14 @@ const projectRoot = dirname(fileURLToPath(import.meta.url))
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Temporarily hide these product families, including all their subpages.
+  async redirects() {
+    return ["hydraulic-pumps", "hydraulic-motors", "hydraulic-cylinders", "mobile-control-valve"].map((category) => ({
+      source: `/products/${category}/:path*`,
+      destination: "/products",
+      permanent: false,
+    }))
+  },
   turbopack: {
     root: projectRoot,
   },
