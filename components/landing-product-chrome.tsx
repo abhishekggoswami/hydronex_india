@@ -188,7 +188,7 @@ export function LandingProductNavbar() {
           <button type="button" onClick={() => setOpen((current) => !current)} className={`transition-colors hover:text-[#f26522] ${pathname?.startsWith("/products") ? "text-[#f26522]" : ""}`} aria-expanded={open}>
             Products
           </button>
-          <Link href="/#industries" className="transition-colors hover:text-[#f26522]">Industries</Link>
+
           <Link href="/about" className="transition-colors hover:text-[#f26522]">Company</Link>
           <Link href="/contact" className="transition-colors hover:text-[#f26522]">Contact</Link>
         </div>
@@ -261,7 +261,7 @@ export function LandingProductNavbar() {
         <div className="absolute left-3 right-3 top-[calc(100%+0.7rem)] rounded-[1.5rem] bg-white p-5 shadow-2xl md:hidden">
           <div className="mb-3 flex items-center justify-between"><span className="text-[10px] font-bold uppercase tracking-[0.16em] text-black/45">Navigation</span><button type="button" onClick={closeAll} aria-label="Close menu" className="rounded-full bg-black p-1.5 text-white"><X size={14} /></button></div>
           <MobileProductTree close={closeAll} />
-          <div className="mt-3 grid grid-cols-4 gap-2 border-t border-black/10 pt-4 text-xs font-bold"><Link href="/" onClick={closeAll}>Home</Link><Link href="/#industries" onClick={closeAll}>Industries</Link><Link href="/about" onClick={closeAll}>Company</Link><Link href="/contact" onClick={closeAll}>Contact</Link></div>
+          <div className="mt-3 grid grid-cols-3 gap-2 border-t border-black/10 pt-4 text-xs font-bold"><Link href="/" onClick={closeAll}>Home</Link><Link href="/about" onClick={closeAll}>Company</Link><Link href="/contact" onClick={closeAll}>Contact</Link></div>
           <div className="mt-5"><QuoteButton onClick={closeAll} /></div>
         </div>
       )}
